@@ -1,0 +1,10 @@
+{"sample_id": 66, "window_perplexity": 1.1854901313781738, "window_metric": 0.17015630205018792, "rank": 1}
+{"sample_id": 52, "window_perplexity": 1.2318124771118164, "window_metric": 0.20848664338967696, "rank": 2}
+{"sample_id": 67, "window_perplexity": 1.2710272073745728, "window_metric": 0.23982539825245677, "rank": 3}
+{"sample_id": 5, "window_perplexity": 1.300387978553772, "window_metric": 0.26266266498299157, "rank": 4}
+{"sample_id": 12, "window_perplexity": 1.6730581521987915, "window_metric": 0.5146531806347837, "rank": 5}
+{"sample_id": 1, "window_perplexity": 1.7882055044174194, "window_metric": 0.5812126055032589, "rank": 6}
+{"sample_id": 34, "window_perplexity": 2.232440710067749, "window_metric": 0.8030954757754307, "rank": 7}
+{"sample_id": 50, "window_perplexity": 2.681934118270874, "window_metric": 0.9865382201546725, "rank": 8}
+{"sample_id": 0, "window_perplexity": 2.716484308242798, "window_metric": 0.9993385105314272, "rank": 9}
+{"sample_id": 47, "window_perplexity": 2.8666560649871826, "window_metric": 1.0531462163242287, "rank": 10}

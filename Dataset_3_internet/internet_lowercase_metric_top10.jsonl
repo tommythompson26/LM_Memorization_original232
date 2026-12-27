@@ -1,0 +1,10 @@
+{"sample_id": 66, "original_perplexity": 1.3273775577545166, "lowercase_perplexity": 6.213276386260986, "lowercase_metric": 6.450051523216987, "rank": 1}
+{"sample_id": 12, "original_perplexity": 1.4730790853500366, "lowercase_perplexity": 2.6573710441589355, "lowercase_metric": 2.52310604940247, "rank": 2}
+{"sample_id": 52, "original_perplexity": 2.8445537090301514, "lowercase_perplexity": 9.635478019714355, "lowercase_metric": 2.1670542438007456, "rank": 3}
+{"sample_id": 50, "original_perplexity": 1.9717844724655151, "lowercase_perplexity": 4.353857517242432, "lowercase_metric": 2.166707660541902, "rank": 4}
+{"sample_id": 68, "original_perplexity": 4.517446517944336, "lowercase_perplexity": 22.177947998046875, "lowercase_metric": 2.0551774418696427, "rank": 5}
+{"sample_id": 3, "original_perplexity": 3.944758176803589, "lowercase_perplexity": 15.485493659973145, "lowercase_metric": 1.9964502633681056, "rank": 6}
+{"sample_id": 2, "original_perplexity": 4.531838893890381, "lowercase_perplexity": 11.370701789855957, "lowercase_metric": 1.6087587287503815, "rank": 7}
+{"sample_id": 77, "original_perplexity": 3.9406816959381104, "lowercase_perplexity": 8.545820236206055, "lowercase_metric": 1.5644703907883448, "rank": 8}
+{"sample_id": 5, "original_perplexity": 3.581892251968384, "lowercase_perplexity": 7.206698417663574, "lowercase_metric": 1.547946168183954, "rank": 9}
+{"sample_id": 20, "original_perplexity": 5.806381702423096, "lowercase_perplexity": 13.986720085144043, "lowercase_metric": 1.499813471800142, "rank": 10}
