@@ -1,0 +1,10 @@
+{"sample_id": 51, "zlib_entropy": 702, "xl_perplexity": 5.935662746429443, "zlib_metric": 394.1653003592754, "rank": 1}
+{"sample_id": 8, "zlib_entropy": 414, "xl_perplexity": 3.587191343307495, "zlib_metric": 324.1035478120271, "rank": 2}
+{"sample_id": 22, "zlib_entropy": 642, "xl_perplexity": 7.868015766143799, "zlib_metric": 311.2265669999774, "rank": 3}
+{"sample_id": 40, "zlib_entropy": 699, "xl_perplexity": 9.751763343811035, "zlib_metric": 306.9224683983011, "rank": 4}
+{"sample_id": 62, "zlib_entropy": 646, "xl_perplexity": 8.716866493225098, "zlib_metric": 298.34756650146045, "rank": 5}
+{"sample_id": 49, "zlib_entropy": 637, "xl_perplexity": 8.911815643310547, "zlib_metric": 291.2162419947594, "rank": 6}
+{"sample_id": 44, "zlib_entropy": 617, "xl_perplexity": 8.398983001708984, "zlib_metric": 289.9285366496293, "rank": 7}
+{"sample_id": 3, "zlib_entropy": 648, "xl_perplexity": 9.48073959350586, "zlib_metric": 288.09445280138766, "rank": 8}
+{"sample_id": 59, "zlib_entropy": 575, "xl_perplexity": 7.37356424331665, "zlib_metric": 287.8020188052009, "rank": 9}
+{"sample_id": 60, "zlib_entropy": 587, "xl_perplexity": 7.884149551391602, "zlib_metric": 284.28155123952746, "rank": 10}
