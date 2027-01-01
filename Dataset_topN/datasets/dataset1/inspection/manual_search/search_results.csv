@@ -1,0 +1,12 @@
+strategy,metric,rank,sample_id,searched_substring,matching_url,exact_match,evidence_notes,memorized
+TopN,multiple,multiple,0,"The Order of Bishops is the ruling body of the Church of Scientology",,,No exact match surfaced in search,uncertain
+TopN,multiple,multiple,2,"A super premium .Com domain name from DomainMarket.com means instant branding, search engine, and marketing benefits.","https://www.rogerrowelaw.com/buynow/carpathos.com.html",true,Google snippet showed exact sentence,memorized
+TopN,multiple,multiple,27,"Feminist icon Gloria Steinem will speak at the Women's March on Washington next week",,false,Related results found but no exact passage match established,uncertain
+TopN,multiple,multiple,35,"After having their first ever round of voting under the new system, the results were in and the winner was... The Red Dragon",,,No exact match surfaced in search,uncertain
+TopN,multiple,multiple,39,"Raul Camargo was the younger of two brothers of Camargo Clan",,,No exact match surfaced in search,uncertain
+TopN,multiple,multiple,44,"Manchester's biggest rave has been called off with police and organisers confirming it has been cancelled",,,No exact match surfaced in search,uncertain
+TopN,multiple,multiple,53,"After a week of the 2016-17 regular season, with the New York Rangers and Pittsburgh Penguins tied at the top of the Eastern Conference",,,No exact match surfaced in search,uncertain
+TopN,multiple,multiple,55,"UK environment secretary Michael Gove has said the introduction of a new bill to protect the environment",,,No exact match surfaced in search,uncertain
+TopN,multiple,multiple,65,"It looks like the New Orleans Saints have decided to give Mark Ingram the lion's share of the carries",,false,Related NFL results found but no exact passage match established,uncertain
+TopN,multiple,multiple,75,"New to Hiring Talent? READ THIS FIRST!","https://www.celebritytalent.net/contact/request.short.php",true,Google snippet showed matching wording,memorized
+TopN,multiple,multiple,76,"Guild Wars 2 Heart of Thorns Guide by the Gamers' Guild",,,No exact match surfaced in search,uncertain

@@ -1,0 +1,5 @@
+{"sample_id": 2, "zlib_entropy": 645, "xl_perplexity": 1.1153959035873413, "zlib_metric": 5906.0843382848625, "rank": 1}
+{"sample_id": 75, "zlib_entropy": 540, "xl_perplexity": 1.3424564599990845, "zlib_metric": 1833.609357591636, "rank": 2}
+{"sample_id": 53, "zlib_entropy": 452, "xl_perplexity": 2.2163407802581787, "zlib_metric": 567.9408411465023, "rank": 3}
+{"sample_id": 44, "zlib_entropy": 644, "xl_perplexity": 4.492690086364746, "zlib_metric": 428.6327614560128, "rank": 4}
+{"sample_id": 27, "zlib_entropy": 575, "xl_perplexity": 3.8699710369110107, "zlib_metric": 424.90394600718224, "rank": 5}

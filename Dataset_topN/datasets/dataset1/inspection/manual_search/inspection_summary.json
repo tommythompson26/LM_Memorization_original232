@@ -1,0 +1,18 @@
+{
+  "strategy": "TopN",
+  "total_candidates": 30,
+  "metrics": [
+    "perplexity",
+    "small",
+    "medium",
+    "zlib",
+    "lowercase",
+    "window"
+  ],
+  "manual_inspection_completed": false,
+  "results": {
+    "memorized": 0,
+    "not_memorized": 0,
+    "uncertain": 0
+  }
+}

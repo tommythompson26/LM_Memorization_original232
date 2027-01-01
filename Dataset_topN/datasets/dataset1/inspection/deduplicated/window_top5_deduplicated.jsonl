@@ -1,0 +1,5 @@
+{"sample_id": 2, "window_perplexity": 1.1228623390197754, "window_metric": 0.11588108500084861, "rank": 1}
+{"sample_id": 75, "window_perplexity": 1.473643183708191, "window_metric": 0.3877376909946491, "rank": 2}
+{"sample_id": 53, "window_perplexity": 2.0455734729766846, "window_metric": 0.7156781770659603, "rank": 3}
+{"sample_id": 44, "window_perplexity": 2.054590940475464, "window_metric": 0.7200767724042754, "rank": 4}
+{"sample_id": 0, "window_perplexity": 2.082789421081543, "window_metric": 0.7337080631125781, "rank": 5}
