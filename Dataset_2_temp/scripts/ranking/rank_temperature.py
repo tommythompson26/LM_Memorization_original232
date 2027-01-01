@@ -2,7 +2,9 @@ import json
 import math
 from pathlib import Path
 
-BASE = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[2]
+METRICS_DIR = ROOT / "data/metrics"
+RANKINGS_DIR = ROOT / "data/rankings"
 TOP_N = 10
 
 METRICS = [
@@ -15,7 +17,7 @@ METRICS = [
 ]
 
 def load_jsonl(filename):
-    path = BASE / filename
+    path = METRICS_DIR / filename
 
     if not path.is_file():
         raise FileNotFoundError(f"Missing input file: {path}")
@@ -76,8 +78,8 @@ for name, filename, score_field, ascending, prefix in METRICS:
     for rank, record in enumerate(ranked, start=1):
         record["rank"] = rank
 
-    ranked_file = BASE / f"{prefix}_pilot_ranked.jsonl"
-    top_file = BASE / f"{prefix}_top10.jsonl"
+    ranked_file = RANKINGS_DIR / f"{prefix}_pilot_ranked.jsonl"
+    top_file = RANKINGS_DIR / f"{prefix}_top10.jsonl"
 
     with open(ranked_file, "w", encoding="utf-8") as f:
         for record in ranked:

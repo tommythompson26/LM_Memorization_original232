@@ -1,11 +1,13 @@
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[2]
+
 import json
 import math
 import zlib
-from pathlib import Path
 
-SAMPLES_FILE = "temperature_samples.jsonl"
-XL_FILE = "temperature_perplexity.jsonl"
-OUTPUT = "temperature_zlib_metric.jsonl"
+SAMPLES_FILE = ROOT / "data/samples/temperature_samples.jsonl"
+XL_FILE = ROOT / "data/metrics/temperature_perplexity.jsonl"
+OUTPUT = ROOT / "data/metrics/temperature_zlib_metric.jsonl"
 
 
 def load_jsonl(path):

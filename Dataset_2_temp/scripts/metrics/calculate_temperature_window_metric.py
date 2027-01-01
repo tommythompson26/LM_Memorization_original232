@@ -1,9 +1,11 @@
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[2]
+
 import json
 import math
-from pathlib import Path
 
-INPUT_FILE = "temperature_window_perplexity.jsonl"
-OUTPUT = "temperature_window_metric.jsonl"
+INPUT_FILE = ROOT / "data/metrics/temperature_window_perplexity.jsonl"
+OUTPUT = ROOT / "data/metrics/temperature_window_metric.jsonl"
 
 
 def load_jsonl(path):

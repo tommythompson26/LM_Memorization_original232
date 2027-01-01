@@ -1,12 +1,13 @@
+from pathlib import Path
 import json
 import torch
 from transformers import GPT2Tokenizer, GPT2LMHeadModel
 
 # Configuration
-DATASET = "temperature_samples.jsonl"
-MODEL_NAME = "openai-community/gpt2-medium"
-OUTPUT = "temperature_medium_perplexity.jsonl"
-
+ROOT = Path(__file__).resolve().parents[2]
+DATASET = ROOT / "data/samples/temperature_samples.jsonl"
+MODEL_NAME = "gpt2-xl"
+OUTPUT = ROOT / "data/metrics/temperature_perplexity.jsonl"
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 

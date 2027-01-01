@@ -20,10 +20,18 @@ def load_jsonl(path):
 parser = argparse.ArgumentParser()
 parser.add_argument("--samples", required=True)
 parser.add_argument("--prefix", required=True)
+parser.add_argument("--rankings", help="Folder holding the *_top10.jsonl files")
 args = parser.parse_args()
 
 samples_file = Path(args.samples)
-ranking_dir = samples_file.parent
+
+# Rankings sit beside the samples (flat layout) or in a sibling rankings/ folder.
+if args.rankings:
+    ranking_dir = Path(args.rankings)
+elif samples_file.parent.name == "samples":
+    ranking_dir = samples_file.parent.parent / "rankings"
+else:
+    ranking_dir = samples_file.parent
 
 samples = load_jsonl(samples_file)
 sample_map = {r["sample_id"]: r["text"] for r in samples}

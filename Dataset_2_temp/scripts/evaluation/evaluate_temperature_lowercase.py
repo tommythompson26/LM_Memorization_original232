@@ -1,11 +1,13 @@
+from pathlib import Path
 import json
 import torch
 from transformers import GPT2Tokenizer, GPT2LMHeadModel
 
 # Configuration
-DATASET = "temperature_samples.jsonl"
+ROOT = Path(__file__).resolve().parents[2]
+DATASET = ROOT / "data/samples/temperature_samples.jsonl"
 MODEL_NAME = "gpt2-xl"
-OUTPUT = "temperature_perplexity.jsonl"
+OUTPUT = ROOT / "data/metrics/temperature_lowercase_perplexity.jsonl"
 
 device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
@@ -42,7 +44,9 @@ with open(DATASET) as f, open(OUTPUT, "w") as out:
     for line in f:
         sample = json.loads(line)
 
-        ppl = calculate_perplexity(sample["text"])
+        ppl = calculate_perplexity(sample["text"].lower())
+
+        print(f"Sample {sample['sample_id']} | Lowercase PPL: {ppl:.4f}", flush=True)
 
 
 
@@ -52,8 +56,6 @@ with open(DATASET) as f, open(OUTPUT, "w") as out:
         }
 
         out.write(json.dumps(record) + "\n")
-
-        print(f"Sample {sample['sample_id']}: PPL = {ppl:.6f}", flush=True)
 
 print("Perplexity evaluation complete.")
 

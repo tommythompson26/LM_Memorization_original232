@@ -1,1 +1,23 @@
 commoncrawl.warc.wet
+
+# Top-N experiment outputs
+Dataset_topN/*.jsonl
+Dataset_topN/topN_checkpoint.json
+Dataset_topN/__pycache__/
+
+
+
+# Temperature experiment outputs
+Dataset_2_temp/checkpoints/temperature_checkpoint.json
+Dataset_2_temp/data/samples/temperature_samples.jsonl
+
+# Internet dataset outputs
+Dataset_3_internet/internet_corpus.txt
+Dataset_3_internet/internet_samples.jsonl
+Dataset_3_internet/internet_checkpoint.json
+Dataset_3_internet/*.save
+
+
+
+# Local editor settings
+.vscode/

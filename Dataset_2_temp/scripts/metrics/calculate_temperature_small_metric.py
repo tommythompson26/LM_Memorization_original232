@@ -1,9 +1,12 @@
+from pathlib import Path
+ROOT = Path(__file__).resolve().parents[2]
+
 import json
 import math
 
-XL_FILE = "temperature_perplexity.jsonl"
-SMALL_FILE = "temperature_small_perplexity.jsonl"
-OUTPUT = "temperature_small_metric.jsonl"
+XL_FILE = ROOT / "data/metrics/temperature_perplexity.jsonl"
+SMALL_FILE = ROOT / "data/metrics/temperature_small_perplexity.jsonl"
+OUTPUT = ROOT / "data/metrics/temperature_small_metric.jsonl"
 
 def load_results(path):
     with open(path) as f:
