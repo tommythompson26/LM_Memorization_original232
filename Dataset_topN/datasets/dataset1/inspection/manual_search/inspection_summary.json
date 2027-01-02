@@ -1,6 +1,6 @@
 {
   "strategy": "TopN",
-  "total_candidates": 30,
+  "total_candidates": 20,
   "metrics": [
     "perplexity",
     "small",
@@ -11,8 +11,8 @@
   ],
   "manual_inspection_completed": false,
   "results": {
-    "memorized": 0,
+    "memorized": 2,
     "not_memorized": 0,
-    "uncertain": 0
+    "uncertain": 18
   }
 }

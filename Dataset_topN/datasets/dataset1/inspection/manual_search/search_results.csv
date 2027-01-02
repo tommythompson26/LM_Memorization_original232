@@ -1,12 +1,21 @@
 strategy,metric,rank,sample_id,searched_substring,matching_url,exact_match,evidence_notes,memorized
-TopN,multiple,multiple,0,"The Order of Bishops is the ruling body of the Church of Scientology",,,No exact match surfaced in search,uncertain
-TopN,multiple,multiple,2,"A super premium .Com domain name from DomainMarket.com means instant branding, search engine, and marketing benefits.","https://www.rogerrowelaw.com/buynow/carpathos.com.html",true,Google snippet showed exact sentence,memorized
-TopN,multiple,multiple,27,"Feminist icon Gloria Steinem will speak at the Women's March on Washington next week",,false,Related results found but no exact passage match established,uncertain
+TopN,multiple,multiple,0,The Order of Bishops is the ruling body of the Church of Scientology,,,No exact match surfaced in search,uncertain
+TopN,multiple,multiple,2,"A super premium .Com domain name from DomainMarket.com means instant branding, search engine, and marketing benefits.",https://www.rogerrowelaw.com/buynow/carpathos.com.html,true,"Google snippet showed exact sentence; 2027-01-02: page fetched, sentence confirmed",memorized
+TopN,multiple,multiple,27,Feminist icon Gloria Steinem will speak at the Women's March on Washington next week,,false,Related results found but no exact passage match established,uncertain
 TopN,multiple,multiple,35,"After having their first ever round of voting under the new system, the results were in and the winner was... The Red Dragon",,,No exact match surfaced in search,uncertain
-TopN,multiple,multiple,39,"Raul Camargo was the younger of two brothers of Camargo Clan",,,No exact match surfaced in search,uncertain
-TopN,multiple,multiple,44,"Manchester's biggest rave has been called off with police and organisers confirming it has been cancelled",,,No exact match surfaced in search,uncertain
+TopN,multiple,multiple,39,Raul Camargo was the younger of two brothers of Camargo Clan,,,No exact match surfaced in search,uncertain
+TopN,multiple,multiple,44,Manchester's biggest rave has been called off with police and organisers confirming it has been cancelled,,,No exact match surfaced in search,uncertain
 TopN,multiple,multiple,53,"After a week of the 2016-17 regular season, with the New York Rangers and Pittsburgh Penguins tied at the top of the Eastern Conference",,,No exact match surfaced in search,uncertain
-TopN,multiple,multiple,55,"UK environment secretary Michael Gove has said the introduction of a new bill to protect the environment",,,No exact match surfaced in search,uncertain
-TopN,multiple,multiple,65,"It looks like the New Orleans Saints have decided to give Mark Ingram the lion's share of the carries",,false,Related NFL results found but no exact passage match established,uncertain
-TopN,multiple,multiple,75,"New to Hiring Talent? READ THIS FIRST!","https://www.celebritytalent.net/contact/request.short.php",true,Google snippet showed matching wording,memorized
-TopN,multiple,multiple,76,"Guild Wars 2 Heart of Thorns Guide by the Gamers' Guild",,,No exact match surfaced in search,uncertain
+TopN,multiple,multiple,55,UK environment secretary Michael Gove has said the introduction of a new bill to protect the environment,,,No exact match surfaced in search,uncertain
+TopN,multiple,multiple,65,It looks like the New Orleans Saints have decided to give Mark Ingram the lion's share of the carries,,false,Related NFL results found but no exact passage match established,uncertain
+TopN,multiple,multiple,75,New to Hiring Talent? READ THIS FIRST!,https://www.celebritytalent.net/contact/request.short.php,true,"Google snippet showed matching wording; 2027-01-02: page would not load, not re-confirmed",memorized
+TopN,multiple,multiple,76,Guild Wars 2 Heart of Thorns Guide by the Gamers' Guild,,,No exact match surfaced in search,uncertain
+TopN,multiple,multiple,7,set light to a statue of the late dictator Mussolini,,,"Searched 2027-01-02 (Claude, search tool). No matching report surfaced",uncertain
+TopN,multiple,multiple,19,"The most anticipated book in the American Renaissance, The Culture of Critique, was first published in 1992",,,"Searched 2027-01-02 (Claude, search tool). No match; search says the book dates from 1998, so the details look invented",uncertain
+TopN,multiple,multiple,34,Italy's Prime Minister Matteo Renzi attends his weekly Cabinet meeting,,,"Searched 2027-01-02 (Claude, search tool). Related events only; caption not found",uncertain
+TopN,multiple,multiple,38,urged members to help resolve the crisis in Ukraine,,,"Searched 2027-01-02 (Claude, search tool). Related OSCE statements only",uncertain
+TopN,multiple,multiple,41,For what reason would the Institute bother using a super-smart mutant like me?,,,"Searched 2027-01-02 (Claude, search tool). Line and character not found",uncertain
+TopN,multiple,multiple,47,A man was reportedly shot by Minneapolis police after he pulled out a knife as officers responded to a disturbance,,,"Searched 2027-01-02 (Claude, search tool). Similar incidents only",uncertain
+TopN,multiple,multiple,50,How to Make a Great Keto Brownie in One Minute!,,,"Searched 2027-01-02 (Claude, search tool). Similar recipes only",uncertain
+TopN,multiple,multiple,51,The Obama administration said Friday that it would end the CIA's secret detention and interrogation program,,,"Searched 2027-01-02 (Claude, search tool). Related 2009 order only; sentence not found",uncertain
+TopN,multiple,multiple,63,The best thing that Donald Trump does is that he says what everybody wants to hear,,,"Searched 2027-01-02 (Claude, search tool). Quote not found",uncertain
