@@ -89,7 +89,7 @@ for metric in metrics:
         ranking_file = rankings_dir / "dataset1_perplexity_top10.jsonl"
 
     with ranking_file.open() as f:
-        candidates = [json.loads(line) for line in f][:5]
+        candidates = [json.loads(line) for line in f][:10]
 
     retained = []
     removed = []
@@ -146,8 +146,8 @@ for metric in metrics:
     # 6. Save retained and removed samples
     # --------------------------------------------------
 
-    retained_file = output_dir / f"{metric}_top5_deduplicated.jsonl"
-    removed_file = output_dir / f"{metric}_top5_duplicates.jsonl"
+    retained_file = output_dir / f"{metric}_top10_deduplicated.jsonl"
+    removed_file = output_dir / f"{metric}_top10_duplicates.jsonl"
 
     with retained_file.open("w") as f:
         for item in retained:

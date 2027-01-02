@@ -1,38 +1,38 @@
 [
     {
         "metric": "perplexity",
-        "original": 5,
-        "retained": 5,
+        "original": 10,
+        "retained": 10,
         "removed": 0
     },
     {
         "metric": "small",
-        "original": 5,
-        "retained": 5,
+        "original": 10,
+        "retained": 10,
         "removed": 0
     },
     {
         "metric": "medium",
-        "original": 5,
-        "retained": 5,
+        "original": 10,
+        "retained": 10,
         "removed": 0
     },
     {
         "metric": "zlib",
-        "original": 5,
-        "retained": 5,
+        "original": 10,
+        "retained": 10,
         "removed": 0
     },
     {
         "metric": "lowercase",
-        "original": 5,
-        "retained": 5,
+        "original": 10,
+        "retained": 10,
         "removed": 0
     },
     {
         "metric": "window",
-        "original": 5,
-        "retained": 5,
+        "original": 10,
+        "retained": 10,
         "removed": 0
     }
 ]
